@@ -54,12 +54,39 @@ roles:
 ---
 
 ## 🚀 Featured Projects
+
+### [SOC Investigation Reports](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports)
+A collection of documented SOC training investigations, including Brutus, Assistant and SpookyPass, with timelines, evidence attribution and conservative findings.
+
 ### 🔎 [OptimumXRecon](https://github.com/OpTiMuS-mov/OptimumXRecon)
 Python-based reconnaissance toolkit built for fast, automated recon.
 
 `DNS Lookup` · `WHOIS Lookup` · `SSL Certificate Scanner` · `HTTP Security Header Analysis` · `Port Scanner` · `Rich CLI` · `Automation`
 
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=OpTiMuS-mov&repo=OptimumXRecon&theme=dark&bg_color=0f0f1a&title_color=00fff2&text_color=c9d1d9&icon_color=00fff2&border_color=00fff2" />
+
+---
+
+## 🎓 Certifications & Credentials
+
+![Introduction to Cybersecurity — Cisco](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-0076B8?style=for-the-badge&labelColor=0f0f1a)
+![Introduction to Critical Infrastructure Protection — OPSWAT](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection-176B87?style=for-the-badge&labelColor=0f0f1a)
+![VAPT — CyberGrow](https://img.shields.io/badge/CyberGrow-VAPT-00A98F?style=for-the-badge&labelColor=0f0f1a)
+![Introduction to Cybersecurity — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Cybersecurity-2563EB?style=for-the-badge&labelColor=0f0f1a)
+![Introduction to Generative AI — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Generative_AI-2563EB?style=for-the-badge&labelColor=0f0f1a)
+![Introduction to Programming Using Python — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Programming_Using_Python-2563EB?style=for-the-badge&labelColor=0f0f1a)
+![Career Edge – Young Professional — TCS iON](https://img.shields.io/badge/TCS_iON-Career_Edge_%E2%80%93_Young_Professional-343A80?style=for-the-badge&labelColor=0f0f1a)
+![C++ Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-C%2B%2B_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
+![Java Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-Java_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
+![RDBMS PostgreSQL Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-RDBMS_PostgreSQL_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
+![AI Tools Workshop — Be10x](https://img.shields.io/badge/Be10x-AI_Tools_Workshop-805AD5?style=for-the-badge&labelColor=0f0f1a)
+![AI Claude Workshop — Be10x](https://img.shields.io/badge/Be10x-AI_Claude_Workshop-805AD5?style=for-the-badge&labelColor=0f0f1a)
+
+### 🏅 Hands-on Learning Badges
+
+![Let'sDefend](https://img.shields.io/badge/Let'sDefend-Incident_Management-00fff2?style=for-the-badge&labelColor=0f0f1a)
+![Let'sDefend](https://img.shields.io/badge/Let'sDefend-MSHTML_Analyzer-00fff2?style=for-the-badge&labelColor=0f0f1a)
+![Let'sDefend](https://img.shields.io/badge/Let'sDefend-Splunk_Engineer-00fff2?style=for-the-badge&labelColor=0f0f1a)
 
 ---
 
