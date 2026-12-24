@@ -69,24 +69,24 @@ Python-based reconnaissance toolkit built for fast, automated recon.
 
 ## 🎓 Certifications & Credentials
 
-![Introduction to Cybersecurity — Cisco](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-0076B8?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=opswat.com&amp;sz=64" width="20" height="20" alt="OPSWAT logo" /> ![Introduction to Critical Infrastructure Protection — OPSWAT](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection-176B87?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=cybergrow.com&amp;sz=64" width="20" height="20" alt="CyberGrow logo" /> ![VAPT — CyberGrow](https://img.shields.io/badge/CyberGrow-VAPT-00A98F?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=simplilearn.com&amp;sz=64" width="20" height="20" alt="Simplilearn logo" /> ![Introduction to Cybersecurity — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Cybersecurity-2563EB?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=simplilearn.com&amp;sz=64" width="20" height="20" alt="Simplilearn logo" /> ![Introduction to Generative AI — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Generative_AI-2563EB?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=simplilearn.com&amp;sz=64" width="20" height="20" alt="Simplilearn logo" /> ![Introduction to Programming Using Python — Simplilearn](https://img.shields.io/badge/Simplilearn-Introduction_to_Programming_Using_Python-2563EB?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=tcsion.com&amp;sz=64" width="20" height="20" alt="TCS iON logo" /> ![Career Edge – Young Professional — TCS iON](https://img.shields.io/badge/TCS_iON-Career_Edge_%E2%80%93_Young_Professional-343A80?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=iitb.ac.in&amp;sz=64" width="20" height="20" alt="IIT Bombay logo" /> ![C++ Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-C%2B%2B_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=iitb.ac.in&amp;sz=64" width="20" height="20" alt="IIT Bombay logo" /> ![Java Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-Java_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=iitb.ac.in&amp;sz=64" width="20" height="20" alt="IIT Bombay logo" /> ![RDBMS PostgreSQL Training — IIT Bombay Spoken Tutorial](https://img.shields.io/badge/IIT_Bombay_Spoken_Tutorial-RDBMS_PostgreSQL_Training-8B5E34?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=be10x.in&amp;sz=64" width="20" height="20" alt="Be10x logo" /> ![AI Tools Workshop — Be10x](https://img.shields.io/badge/Be10x-AI_Tools_Workshop-805AD5?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=be10x.in&amp;sz=64" width="20" height="20" alt="Be10x logo" /> ![AI Claude Workshop — Be10x](https://img.shields.io/badge/Be10x-AI_Claude_Workshop-805AD5?style=for-the-badge&labelColor=0f0f1a)
+- ![Introduction to Cybersecurity](https://img.shields.io/badge/Introduction_to_Cybersecurity-0076B8?style=flat-square&logo=cisco&logoColor=white) — **Cisco**
+- ![Introduction to Critical Infrastructure Protection](https://img.shields.io/badge/Introduction_to_Critical_Infrastructure_Protection-176B87?style=flat-square&logo=shield&logoColor=white) — **OPSWAT**
+- ![VAPT](https://img.shields.io/badge/VAPT-00A98F?style=flat-square&logo=shield&logoColor=white) — **CyberGrow**
+- ![Introduction to Cybersecurity](https://img.shields.io/badge/Introduction_to_Cybersecurity-2563EB?style=flat-square&logo=simplilearn&logoColor=white) — **Simplilearn**
+- ![Introduction to Generative AI](https://img.shields.io/badge/Introduction_to_Generative_AI-2563EB?style=flat-square&logo=simplilearn&logoColor=white) — **Simplilearn**
+- ![Introduction to Programming Using Python](https://img.shields.io/badge/Introduction_to_Programming_Using_Python-2563EB?style=flat-square&logo=simplilearn&logoColor=white) — **Simplilearn**
+- ![Career Edge – Young Professional](https://img.shields.io/badge/Career_Edge_%E2%80%93_Young_Professional-343A80?style=flat-square&logo=tcs&logoColor=white) — **TCS iON**
+- ![C++ Training](https://img.shields.io/badge/C%2B%2B_Training-00599C?style=flat-square&logo=cplusplus&logoColor=white) — **IIT Bombay Spoken Tutorial**
+- ![Java Training](https://img.shields.io/badge/Java_Training-E76F00?style=flat-square&logo=java&logoColor=white) — **IIT Bombay Spoken Tutorial**
+- ![RDBMS PostgreSQL Training](https://img.shields.io/badge/RDBMS_PostgreSQL_Training-4169E1?style=flat-square&logo=postgresql&logoColor=white) — **IIT Bombay Spoken Tutorial**
+- ![AI Tools Workshop](https://img.shields.io/badge/AI_Tools_Workshop-805AD5?style=flat-square&logo=openai&logoColor=white) — **Be10x**
+- ![AI Claude Workshop](https://img.shields.io/badge/AI_Claude_Workshop-D97757?style=flat-square&logo=anthropic&logoColor=white) — **Be10x**
 
 ### 🏅 Hands-on Learning Badges
 
-<img src="https://www.google.com/s2/favicons?domain=letsdefend.io&amp;sz=64" width="20" height="20" alt="Let'sDefend logo" /> ![Let'sDefend](https://img.shields.io/badge/Let'sDefend-Incident_Management-00fff2?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=letsdefend.io&amp;sz=64" width="20" height="20" alt="Let'sDefend logo" /> ![Let'sDefend](https://img.shields.io/badge/Let'sDefend-MSHTML_Analyzer-00fff2?style=for-the-badge&labelColor=0f0f1a)
-<img src="https://www.google.com/s2/favicons?domain=letsdefend.io&amp;sz=64" width="20" height="20" alt="Let'sDefend logo" /> ![Let'sDefend](https://img.shields.io/badge/Let'sDefend-Splunk_Engineer-00fff2?style=for-the-badge&labelColor=0f0f1a)
+- ![Incident Management](https://img.shields.io/badge/Incident_Management-00fff2?style=flat-square&logo=shield&logoColor=black) — **Let'sDefend**
+- ![MSHTML Analyzer](https://img.shields.io/badge/MSHTML_Analyzer-00fff2?style=flat-square&logo=windows&logoColor=black) — **Let'sDefend**
+- ![Splunk Engineer](https://img.shields.io/badge/Splunk_Engineer-00fff2?style=flat-square&logo=splunk&logoColor=black) — **Let'sDefend**
 
 ---
 
