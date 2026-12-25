@@ -59,9 +59,15 @@ roles:
 A collection of documented SOC training investigations, including Brutus, Assistant and SpookyPass, with timelines, evidence attribution and conservative findings.
 
 ### 🔎 [OptimumXRecon](https://github.com/OpTiMuS-mov/OptimumXRecon)
-Python-based reconnaissance toolkit built for fast, automated recon.
+A modular Python cybersecurity CLI toolkit developed as a team project, with a Rich console interface and HTML reporting.
 
-`DNS Lookup` · `WHOIS Lookup` · `SSL Certificate Scanner` · `HTTP Security Header Analysis` · `Port Scanner` · `Rich CLI` · `Automation`
+- **Reconnaissance:** DNS, WHOIS, SSL/TLS, port scanning and subdomain enumeration.
+- **Web analysis:** HTTP security headers and technology fingerprinting.
+- **Threat intelligence:** VirusTotal integration.
+- **Reporting:** Full-scan mode and dark-mode HTML reports with executive summaries.
+- **Project status:** v1.1 — reporting, input validation and improvements to the CLI.
+
+**Team:** Avinash Kotarya (lead/backend), Yash Sunsariya (frontend), Garima Mandloi (testing/documentation).
 
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=OpTiMuS-mov&repo=OptimumXRecon&theme=dark&bg_color=0f0f1a&title_color=00fff2&text_color=c9d1d9&icon_color=00fff2&border_color=00fff2" />
 
