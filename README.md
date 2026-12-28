@@ -101,6 +101,9 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 ---
 
 ## 🧪 Hands-On Cybersecurity Learning
+### 🧩 Hack The Box — Completed Challenges
+- **BFT** — Completed
+
 ### 🛡️ Let'sDefend — SOC Training
 `Alert Analysis` · `Incident Investigation` · `SOC Workflows` · `Security Playbooks` · `MITRE ATT&CK` · `Threat Detection`
 
