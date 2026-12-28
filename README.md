@@ -56,7 +56,11 @@ roles:
 ## 🚀 Featured Projects
 
 ### [SOC Investigation Reports](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports)
-A collection of documented SOC training investigations, including Brutus, Assistant and SpookyPass, with timelines, evidence attribution and conservative findings.
+A structured collection of hands-on security investigations across Linux, Windows and network evidence. Reports separate observed artefacts from interpretation and mark findings that still need independent validation.
+
+**Documented cases:** [Brutus](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Linux-Investigations/Brutus) · [SpookyPass](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Linux-Investigations/SpookyPass) · [SSHole](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Linux-Investigations/SSHole) · [CincoDeTiburon](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Network-Investigations/CincoDeTiburon) · [Assistant](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Windows-Investigations/Assistant) · [FortySeven-2](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Windows-Investigations/FortySeven-2) · [Flag Command](https://github.com/OpTiMuS-mov/SOC-Investigation-Reports/tree/main/Web-Investigations/Flag-Command)
+
+**Focus areas:** event timelines, evidence review, endpoint artefacts, authentication activity, network traffic and investigation documentation.
 
 ### 🔎 [OptimumXRecon](https://github.com/OpTiMuS-mov/OptimumXRecon)
 A modular Python cybersecurity CLI toolkit developed as a team project, with a Rich console interface and HTML reporting.
