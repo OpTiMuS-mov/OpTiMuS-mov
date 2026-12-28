@@ -62,6 +62,8 @@ A structured collection of hands-on security investigations across Linux, Window
 
 **Focus areas:** event timelines, evidence review, endpoint artefacts, authentication activity, network traffic and investigation documentation.
 
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=OpTiMuS-mov&repo=SOC-Investigation-Reports&theme=dark&bg_color=0f0f1a&title_color=00fff2&text_color=c9d1d9&icon_color=00fff2&border_color=00fff2" />
+
 ### 🔎 [OptimumXRecon](https://github.com/OpTiMuS-mov/OptimumXRecon)
 A modular Python cybersecurity CLI toolkit developed as a team project, with a Rich console interface and HTML reporting.
 
