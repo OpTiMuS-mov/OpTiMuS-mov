@@ -75,7 +75,7 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 
 **Team:** Avinash Kotarya (lead/backend), Yash Sunsariya (frontend), Garima Mandloi (testing/documentation).
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=OpTiMuS-mov&repo=OptimumXRecon&theme=dark&bg_color=0f0f1a&title_color=00fff2&text_color=c9d1d9&icon_color=00fff2&border_color=00fff2" />
+<a href="https://github.com/OpTiMuS-mov/OptimumXRecon"><img src="./assets/optimumxrecon-card.svg" alt="OptimumXRecon repository card" width="495" /></a>
 
 ---
 
