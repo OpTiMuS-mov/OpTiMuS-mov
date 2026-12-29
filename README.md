@@ -35,7 +35,7 @@ roles:
 
 ## 🛠️ Tech Stack
 **Languages**
-<img src="https://skillicons.dev/icons?i=py,cpp,bash,html,css" />
+<img src="https://skillicons.dev/icons?i=py,cpp,bash" />
 
 **Operating Systems**
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
