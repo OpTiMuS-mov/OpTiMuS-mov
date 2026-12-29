@@ -94,6 +94,32 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 - ![AI Tools Workshop](https://img.shields.io/badge/AI_Tools_Workshop-805AD5?style=flat-square&logo=openai&logoColor=white) — **Be10x**
 - ![AI Claude Workshop](https://img.shields.io/badge/AI_Claude_Workshop-D97757?style=flat-square&logo=anthropic&logoColor=white) — **Be10x**
 
+### 🟩 Hack The Box — Earned Badges
+
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-Earned_Badges-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/profile/019ef411-c496-71f3-8a32-ab1fd8594989)
+
+- ![Academician](https://img.shields.io/badge/Academician-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Academician**
+- ![Crawl, walk, run](https://img.shields.io/badge/Crawl%2C_walk%2C_run-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Crawl, walk, run**
+- ![Lab Builder](https://img.shields.io/badge/Lab_Builder-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Lab Builder**
+- ![Malware Engineer](https://img.shields.io/badge/Malware_Engineer-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Malware Engineer**
+- ![Intel Hunter](https://img.shields.io/badge/Intel_Hunter-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Intel Hunter**
+- ![Force Watcher](https://img.shields.io/badge/Force_Watcher-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Force Watcher**
+- ![Livebreaker](https://img.shields.io/badge/Livebreaker-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Livebreaker**
+- ![File Slayer](https://img.shields.io/badge/File_Slayer-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **File Slayer**
+- ![Core Analyzer](https://img.shields.io/badge/Core_Analyzer-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Core Analyzer**
+- ![Log Tracker](https://img.shields.io/badge/Log_Tracker-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Log Tracker**
+- ![Hook Breaker](https://img.shields.io/badge/Hook_Breaker-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Hook Breaker**
+- ![Shield Architect](https://img.shields.io/badge/Shield_Architect-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Shield Architect**
+- ![SIEM Neophyte](https://img.shields.io/badge/SIEM_Neophyte-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **SIEM Neophyte**
+- ![SOC Initiate](https://img.shields.io/badge/SOC_Initiate-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **SOC Initiate**
+- ![Data Ranger](https://img.shields.io/badge/Data_Ranger-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Data Ranger**
+- ![VT Scout](https://img.shields.io/badge/VT_Scout-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **VT Scout**
+- ![Response Conductor](https://img.shields.io/badge/Response_Conductor-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Response Conductor**
+- ![Triage Pathfinder](https://img.shields.io/badge/Triage_Pathfinder-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Triage Pathfinder**
+- ![IM Novice](https://img.shields.io/badge/IM_Novice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **IM Novice**
+- ![Corporate Guardian](https://img.shields.io/badge/Corporate_Guardian-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Corporate Guardian**
+- ![Alert Seeker](https://img.shields.io/badge/Alert_Seeker-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Alert Seeker**
+
 ### 🏅 Hands-on Learning Badges
 
 - ![Incident Management](https://img.shields.io/badge/Incident_Management-00fff2?style=flat-square&logo=shield&logoColor=black) — **Let'sDefend**
