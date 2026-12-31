@@ -123,6 +123,7 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 ### 🕵️ Hack The Box — Sherlocks Completed
 
 - **Logjammer** — Completed
+- **Unit42** — Completed
 
 ---
 
