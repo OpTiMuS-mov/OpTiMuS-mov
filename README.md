@@ -124,6 +124,7 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 
 - **Logjammer** — Completed
 - **Unit42** — Completed
+- **BFT** — Completed
 
 ---
 
