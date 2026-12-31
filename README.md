@@ -120,6 +120,12 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 - ![Corporate Guardian](https://img.shields.io/badge/Corporate_Guardian-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Corporate Guardian**
 - ![Alert Seeker](https://img.shields.io/badge/Alert_Seeker-9FEF00?style=flat-square&logo=hackthebox&logoColor=black) **Alert Seeker**
 
+### 🕵️ Hack The Box — Sherlocks Completed
+
+- **Logjammer** — Completed
+
+---
+
 ### 🏅 Hands-on Learning Badges
 
 - ![Incident Management](https://img.shields.io/badge/Incident_Management-00fff2?style=flat-square&logo=shield&logoColor=black) — **Let'sDefend**
