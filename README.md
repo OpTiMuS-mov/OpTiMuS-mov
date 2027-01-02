@@ -134,6 +134,7 @@ A modular Python cybersecurity CLI toolkit developed as a team project, with a R
 - ![Incident Management](https://img.shields.io/badge/Incident_Management-00fff2?style=flat-square&logo=shield&logoColor=black) — **Let'sDefend**
 - ![MSHTML Analyzer](https://img.shields.io/badge/MSHTML_Analyzer-00fff2?style=flat-square&logo=windows&logoColor=black) — **Let'sDefend**
 - ![Splunk Engineer](https://img.shields.io/badge/Splunk_Engineer-00fff2?style=flat-square&logo=splunk&logoColor=black) — **Let'sDefend**
+- ![100% True Positive](https://img.shields.io/badge/100%25_True_Positive-00fff2?style=flat-square&logo=tryhackme&logoColor=black) — **TryHackMe**
 
 ---
 
